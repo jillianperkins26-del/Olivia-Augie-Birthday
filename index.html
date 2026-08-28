@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Birthday Social — Olivia turns 5 + Augie turns 3</title>
+<meta name="description" content="Join us for The Birthday Social! Olivia turns 5 and Augie turns 3 on September 11 at Bouncing Bears in Spring, TX.">
+
+<!-- ============================================================
+     FAVICON — a little star. Safe to ignore/replace.
+============================================================= -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⭐️%3C/text%3E%3C/svg%3E">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     STICKY MINI NAV — appears after you scroll past the hero
+============================================================= -->
+<header class="mini-nav" id="miniNav">
+  <div class="mini-nav-inner">
+    <span class="mini-nav-title">THE BIRTHDAY SOCIAL</span>
+    <a href="#rsvp" class="btn btn-small btn-pink">RSVP</a>
+  </div>
+</header>
+
+<!-- ============================================================
+     HERO SECTION
+     EDIT: event title, kid names/ages, date/time/location, tagline
+============================================================= -->
+<section class="hero" id="top">
+  <div class="hero-decor" aria-hidden="true">
+    <span class="shape star s1">✦</span>
+    <span class="shape star s2">✦</span>
+    <span class="shape sparkle s3">✧</span>
+    <span class="shape smiley s4">☺</span>
+    <span class="shape star s5">✦</span>
+    <span class="blob blob-lime"></span>
+    <span class="blob blob-pink"></span>
+    <span class="blob blob-lav"></span>
+    <span class="checker checker-top"></span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="eyebrow">you're invited to</p>
+
+    <h1 class="hero-title">
+      THE <span class="hero-title-accent">BIRTHDAY</span><br>SOCIAL
+    </h1>
+
+    <p class="hero-names">
+      <span class="name-pill pill-cobalt">Olivia turns 5</span>
+      <span class="plus">+</span>
+      <span class="name-pill pill-pink">Augie turns 3</span>
+    </p>
+
+    <p class="hero-tagline">Come play, celebrate, and party with us</p>
+
+    <div class="hero-facts">
+      <span class="fact">September 11</span>
+      <span class="dot">•</span>
+      <span class="fact">6:30–8:30 PM</span>
+      <span class="dot">•</span>
+      <span class="fact">Bouncing Bears, Spring TX</span>
+    </div>
+
+    <a href="#rsvp" class="btn btn-large btn-cobalt hero-cta">RSVP NOW</a>
+
+    <!-- LIVE COUNTDOWN
+         EDIT the target date in js/script.js — search for PARTY_DATE -->
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="countdown-box cd-1">
+        <span class="cd-num" id="cd-days">00</span>
+        <span class="cd-label">Days</span>
+      </div>
+      <div class="countdown-box cd-2">
+        <span class="cd-num" id="cd-hours">00</span>
+        <span class="cd-label">Hours</span>
+      </div>
+      <div class="countdown-box cd-3">
+        <span class="cd-num" id="cd-mins">00</span>
+        <span class="cd-label">Mins</span>
+      </div>
+      <div class="countdown-box cd-4">
+        <span class="cd-num" id="cd-secs">00</span>
+        <span class="cd-label">Secs</span>
+      </div>
+    </div>
+    <p class="countdown-caption" id="countdownCaption">until the party starts!</p>
+  </div>
+
+  <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,32 C 240,80 480,0 720,24 C 960,48 1200,8 1440,40 L1440,80 L0,80 Z"></path>
+  </svg>
+</section>
+
+<!-- ============================================================
+     PARTY DETAILS SECTION
+     EDIT: any of the four card texts below
+============================================================= -->
+<section class="section details" id="details">
+  <p class="section-eyebrow">the details</p>
+  <h2 class="section-title">EVERYTHING YOU NEED TO KNOW</h2>
+
+  <div class="details-grid">
+    <div class="detail-card card-cobalt">
+      <span class="detail-icon">🗓️</span>
+      <h3>Date</h3>
+      <p>September 11</p>
+    </div>
+    <div class="detail-card card-pink">
+      <span class="detail-icon">⏰</span>
+      <h3>Time</h3>
+      <p>6:30 – 8:30 PM</p>
+    </div>
+    <div class="detail-card card-orange">
+      <span class="detail-icon">📍</span>
+      <h3>Location</h3>
+      <p>Bouncing Bears<br>Spring, TX</p>
+    </div>
+    <div class="detail-card card-lavender">
+      <span class="detail-icon">👟</span>
+      <h3>What to Wear</h3>
+      <p>Come comfy, come cute,<br>come ready to play</p>
+    </div>
+  </div>
+
+  <!-- EDIT: socks note — change/remove this line any time -->
+  <p class="fine-note">✨ Psst — socks may be needed for the play area! ✨</p>
+</section>
+
+<!-- ============================================================
+     RSVP SECTION — working form
+     See README.md to connect Formspree (2-minute setup, no code)
+============================================================= -->
+<section class="section rsvp" id="rsvp">
+  <div class="rsvp-decor" aria-hidden="true">
+    <span class="checker checker-corner"></span>
+  </div>
+
+  <p class="section-eyebrow">don't miss it</p>
+  <h2 class="section-title">SAVE YOUR SPOT</h2>
+  <p class="section-sub">Let us know you're coming — it only takes a minute!</p>
+
+  <div class="rsvp-card">
+    <form id="rsvpForm" class="rsvp-form">
+
+      <!-- Spam trap, invisible to real people -->
+      <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
+
+      <div class="form-row">
+        <label for="parentName">Parent / Adult Name</label>
+        <input type="text" id="parentName" name="Parent / Adult Name" required placeholder="Jane Doe">
+      </div>
+
+      <div class="form-row two-col">
+        <div>
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="Phone Number" required placeholder="(555) 555-5555">
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email" required placeholder="jane@example.com">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Will you attend?</label>
+        <div class="toggle-group" role="radiogroup" aria-label="Will you attend?">
+          <input type="radio" id="attendYes" name="Attending" value="Yes" required>
+          <label for="attendYes" class="toggle-btn toggle-yes">Yes, we're in! 🎉</label>
+          <input type="radio" id="attendNo" name="Attending" value="No">
+          <label for="attendNo" class="toggle-btn toggle-no">Can't make it</label>
+        </div>
+      </div>
+
+      <div class="form-row two-col">
+        <div>
+          <label for="numAdults"># of Adults Attending</label>
+          <input type="number" id="numAdults" name="Number of Adults" min="0" step="1" placeholder="0">
+        </div>
+        <div>
+          <label for="numKids"># of Children Attending</label>
+          <input type="number" id="numKids" name="Number of Children" min="0" step="1" placeholder="0">
+        </div>
+      </div>
+
+      <div class="form-row two-col">
+        <div>
+          <label for="childNames">Child Name(s)</label>
+          <input type="text" id="childNames" name="Child Name(s)" placeholder="e.g. Max, Lucy">
+        </div>
+        <div>
+          <label for="childAges">Child Age(s)</label>
+          <input type="text" id="childAges" name="Child Age(s)" placeholder="e.g. 4, 6">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="allergies">Food Allergies or Dietary Notes</label>
+        <input type="text" id="allergies" name="Allergies / Dietary Notes" placeholder="e.g. peanut allergy, none">
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message for the birthday crew <span class="optional">(optional)</span></label>
+        <textarea id="message" name="Message" rows="3" placeholder="Can't wait to celebrate with you!"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-large btn-cobalt rsvp-submit" id="rsvpSubmitBtn">
+        <span class="btn-text">SEND RSVP</span>
+      </button>
+
+      <p class="form-error" id="formError">Oops — something went wrong. Please try again, or text/call us directly.</p>
+    </form>
+
+    <!-- CONFIRMATION STATE — shown after successful submit -->
+    <div class="rsvp-confirm" id="rsvpConfirm" hidden>
+      <span class="confirm-burst">✦ ✧ ✦</span>
+      <h3>YOU'RE IN</h3>
+      <p>We can't wait to celebrate with you</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     LOCATION SECTION
+     EDIT: the venue blurb, or the maps link below
+============================================================= -->
+<section class="section location">
+  <p class="section-eyebrow">where the fun happens</p>
+  <h2 class="section-title">BOUNCING BEARS</h2>
+  <p class="section-sub">Spring, Texas</p>
+
+  <div class="location-card">
+    <span class="detail-icon">📍</span>
+    <p>Come bounce, climb, and play with us at Bouncing Bears in Spring, TX. Doors open at 6:30 PM — see you there!</p>
+    <a class="btn btn-large btn-lime"
+       href="https://www.google.com/maps/search/?api=1&query=Bouncing+Bears+Spring+TX"
+       target="_blank" rel="noopener">GET DIRECTIONS</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     FINAL CTA SECTION
+============================================================= -->
+<section class="final-cta">
+  <div class="final-decor" aria-hidden="true">
+    <span class="shape star fs1">✦</span>
+    <span class="shape star fs2">✦</span>
+    <span class="shape sparkle fs3">✧</span>
+    <span class="checker checker-bottom"></span>
+  </div>
+  <h2 class="final-title">SEE YOU AT<br>THE SOCIAL</h2>
+  <p class="final-sub">September 11 • Olivia 5 • Augie 3</p>
+  <a href="#rsvp" class="btn btn-large btn-lime">RSVP NOW</a>
+</section>
+
+<footer class="footer">
+  <p>Made with 💛 for Olivia &amp; Augie</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
