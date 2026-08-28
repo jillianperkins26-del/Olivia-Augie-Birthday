@@ -11,7 +11,7 @@
    Example: if Formspree gives you https://formspree.io/f/mabcwxyz
    then set FORM_ENDPOINT = "https://formspree.io/f/mabcwxyz";
 -------------------------------------------------------------------------- */
-const FORM_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+const FORM_ENDPOINT = "https://formspree.io/f/moeqqrno";
 
 
 /* --------------------------------------------------------------------------
