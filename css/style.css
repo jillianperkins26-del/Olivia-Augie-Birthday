@@ -22,7 +22,7 @@
   --shadow-pop: 6px 6px 0px var(--ink);
   --shadow-pop-sm: 4px 4px 0px var(--ink);
 
-  --font-head: "Bricolage Grotesque", "Space Grotesk", system-ui, sans-serif;
+  --font-head: "Unbounded", "Space Grotesk", system-ui, sans-serif;
   --font-body: "Space Grotesk", system-ui, sans-serif;
 }
 
